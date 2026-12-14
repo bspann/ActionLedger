@@ -61,12 +61,12 @@
       AddActionLedgerApplication lives in the Application ring, so the ring declares its own DI
       extension point. Abstractions only, and on AD-1's three-package allowlist. MIT.
     -->
-    <PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.12" />
+    <PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.13" />
   </ItemGroup>
 
   <ItemGroup Label="Web (Story 1.5)">
     <!-- The Blazor WebAssembly host itself; the SDK supplies no implicit version under CPM. -->
-    <PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly" Version="10.0.12" />
+    <PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly" Version="10.0.13" />
     <!-- `dotnet run` on a WASM project needs the dev server to host wwwroot. Build-time only. -->
     <PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly.DevServer" Version="10.0.12" />
     <!-- The component library the whole UI is built from (AD-14, DESIGN.md). -->
@@ -77,7 +77,7 @@
     -->
     <PackageVersion Include="NSwag.MSBuild" Version="14.7.1" />
     <!-- bUnit renders components in-process so component tests ride the existing `dotnet test`. -->
-    <PackageVersion Include="bunit" Version="2.11.3" />
+    <PackageVersion Include="bunit" Version="2.15.2" />
   </ItemGroup>
 
   <!--
@@ -98,7 +98,7 @@
     holds. Abstractions only: the logging implementation stays in the host.
   -->
   <ItemGroup Label="Application logging (Story 2.5)">
-    <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.12" />
+    <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.13" />
   </ItemGroup>
 
   <ItemGroup Label="Architecture rules">
